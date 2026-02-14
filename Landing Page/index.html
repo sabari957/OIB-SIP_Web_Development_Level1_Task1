@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew-tiful Days - Premium Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">☕ Brew-tiful Days</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Brew-tiful Days</h1>
+                <p>Your daily dose of premium coffee and vibes</p>
+                <button class="btn btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">Explore Menu</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1545665225-b55d582f5b5f?w=500&h=500&fit=crop" alt="Coffee Shop Interior">
+                </div>
+                <div class="about-content">
+                    <h2>About Us</h2>
+                    <p>We brew coffee with love and care, using only the finest beans sourced from around the world. Our passion is delivering an exceptional coffee experience with every cup.</p>
+                    <ul class="about-features">
+                        <li>🌍 Ethically sourced beans</li>
+                        <li>☕ Expert baristas</li>
+                        <li>💚 Sustainable practices</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1559056169-641ef64c3ee3?w=400&h=300&fit=crop" alt="Coffee">
+                    <h3>Coffee</h3>
+                    <p>Rich and smooth premium blends</p>
+                    <span class="price">$4.99</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1597318125847-04b42ffd8d9c?w=400&h=300&fit=crop" alt="Tea">
+                    <h3>Tea</h3>
+                    <p>Herbal and soothing tea selection</p>
+                    <span class="price">$3.99</span>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1585236341710-4b0e4e60dff4?w=400&h=300&fit=crop" alt="Pastries">
+                    <h3>Pastries</h3>
+                    <p>Freshly baked daily delights</p>
+                    <span class="price">$5.99</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Brew-tiful Days</h3>
+                <p>Crafting the perfect cup since 2020</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Mon-Fri: 7am - 8pm<br>Sat-Sun: 8am - 9pm</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📧 <a href="mailto:hello@brew-tiful.com">hello@brew-tiful.com</a></p>
+                <p>📞 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Brew-tiful Days. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <hr class="divider">
+    <div class="creator-info">
+        <p>Created by <strong>Sabari</strong> using HTML, CSS & JavaScript tools</p>
+    </div>
+</body>
+</html>
